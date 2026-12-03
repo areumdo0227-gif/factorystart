@@ -1,0 +1,15 @@
+{
+  "updated": "2026-12-03",
+  "landing": "https://areumdo0227-gif.github.io/factorystart/",
+  "goal": "임대매출 월 5천만원 (건물 약 5,000평)",
+  "factories": [
+    { "name": "천안 공장", "lessor": "(주)함라하우징", "status": "임대 가능", "available_pyeong": 1600, "contracted_pyeong": 0 },
+    { "name": "보령 공장", "lessor": "(주)함라", "status": "임대 가능", "available_pyeong": 2000, "contracted_pyeong": 0 },
+    { "name": "상주 공장", "lessor": "(주)함라에이원", "status": "임대 가능", "available_pyeong": 2000, "contracted_pyeong": 0 }
+  ],
+  "photos": {
+    "boryeong": ["photos/boryeong-1-ig.jpg", "photos/boryeong-2-ig.jpg", "photos/boryeong-3-ig.jpg", "photos/boryeong-4-ig.jpg"],
+    "sangju_video": "photos/sangju.mp4"
+  },
+  "notes": ""
+}
