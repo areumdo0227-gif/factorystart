@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>팩토리스타트 | 입찰용 공장 분할 임대 (상주·천안·보령)</title>
+<meta name="description" content="건물 1평과 야적장 1평을 월 1만원에. 100평부터 나눠 임대하는 실제 생산 공장입니다. 업종 가능 여부를 바로 확인하고 입주를 신청하세요.">
+<meta property="og:title" content="팩토리스타트 | 입찰용 공장 분할 임대">
+<meta property="og:description" content="건물 1평 + 야적장 1평 = 월 1만원. 상주·천안·보령, 100평부터.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="photos/boryeong-4.jpg">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+:root{--navy:#10233f;--navy-2:#2a3d5c;--paper:#f3f5f8;--card:#fff;--line:#d5dbe4;--mute:#55657d;--sign:#ffc531;--ok:#1e7b4f;--review:#9a5b00;--no:#b3261e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--navy);font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;-webkit-text-size-adjust:100%}
+h1,h2,h3,p,dl,dd,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;background:rgba(243,245,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{font-weight:700;font-size:17px;text-decoration:none;letter-spacing:-.01em}
+.brand span{margin-left:6px;font-weight:500;font-size:13px;color:var(--mute)}
+.top-cta{padding:7px 14px;border:1.5px solid var(--navy);border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;transition:background .15s,color .15s}
+.top-cta:hover{background:var(--navy);color:#fff}
+.hero,.section,.foot{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}
+.hero{display:grid;gap:28px;padding-top:36px;padding-bottom:40px}
+.kicker{display:inline-block;padding:4px 10px;background:var(--navy);color:#fff;font-size:13px;font-weight:500;border-radius:4px}
+.hero h1{margin-top:16px;font-size:clamp(38px,9vw,68px);line-height:1.12;font-weight:700;letter-spacing:-.03em}
+.lead{margin-top:18px;max-width:34em;font-size:17px;color:var(--navy-2)}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:26px}
+.cta-check{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;background:var(--sign);color:var(--navy);font-weight:700;font-size:17px;text-decoration:none;border-radius:6px;box-shadow:0 3px 0 var(--navy);transition:transform .12s,box-shadow .12s}
+.cta-check:hover{transform:translateY(2px);box-shadow:0 1px 0 var(--navy)}
+.link-apply{font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--sign)}
+.calc{background:var(--navy);color:#fff;border-radius:14px;padding:22px 20px}
+.calc h2{font-size:15px;font-weight:600;color:var(--sign)}
+.calc-input{display:block;margin-top:14px}
+.calc-input>span{display:block;font-size:13px;color:#b9c4d6}
+.calc-input>div{display:flex;align-items:baseline;gap:8px;margin-top:4px}
+.calc-input input{width:100%;min-width:0;padding:6px 0;background:transparent;border:0;border-bottom:2px solid #4a5d7e;border-radius:0;color:#fff;font-family:"IBM Plex Mono",monospace;font-size:40px;font-weight:600;outline:none}
+.calc-input input:focus{border-bottom-color:var(--sign)}
+.calc-input input::-webkit-outer-spin-button,.calc-input input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.calc-input input{-moz-appearance:textfield;appearance:textfield}
+.calc-input em{font-style:normal;font-size:20px;font-weight:600}
+.calc-range{width:100%;margin-top:14px;accent-color:var(--sign)}
+.calc-hint{margin-top:6px;font-size:13px;color:#b9c4d6}
+.calc-rows{margin-top:16px;border-top:1px solid #33466a}
+.calc-rows>div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #33466a;font-size:15px}
+.calc-rows dt{color:#b9c4d6}
+.calc-rows dd{font-family:"IBM Plex Mono",monospace;font-weight:500;white-space:nowrap}
+.calc-rows .total dt,.calc-rows .total dd{color:var(--sign);font-weight:600;font-size:18px}
+.calc-rows .deposit{border-bottom:0}
+.section{padding-top:44px;padding-bottom:12px}
+.section h2{font-size:clamp(24px,5vw,32px);font-weight:700;letter-spacing:-.02em;line-height:1.25}
+.section-lead{margin-top:8px;color:var(--mute)}
+.step{display:inline-block;margin-bottom:8px;padding:2px 9px;border:1.5px solid var(--navy);border-radius:4px;font-size:13px;font-weight:600}
+.terms{display:grid;margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.terms>div{display:grid;grid-template-columns:112px 1fr;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.terms>div:last-child{border-bottom:0}
+.terms dt{font-size:14px;font-weight:600;color:var(--mute)}
+.terms dd b{font-weight:700;background:linear-gradient(transparent 62%,rgba(255,197,49,.55) 62%)}
+.factories{display:grid;gap:14px;margin-top:18px}
+.factory{display:grid;gap:18px;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.factory-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.factory h3{font-size:22px;font-weight:700}
+.tag{padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.tag-open{background:#e0f1e8;color:var(--ok)}
+.tag-talks{background:#fbefd6;color:var(--review)}
+.factory-area{margin-top:12px;font-size:15px}
+.factory-area b{font-family:"IBM Plex Mono",monospace;font-size:30px;font-weight:600}
+.factory-area span{color:var(--mute);font-size:13px}
+.bar{height:8px;margin-top:8px;background:#e6eaf0;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--navy)}
+.factory dl{margin-top:14px;font-size:14px}
+.factory dl>div{display:grid;grid-template-columns:68px 1fr;gap:8px;padding:4px 0}
+.factory dt{color:var(--mute)}
+.factory-note{margin-top:10px;padding:8px 10px;background:#fbefd6;border-radius:6px;font-size:13px;color:#6b4100}
+.media{min-width:0}
+.gallery{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:8px;-webkit-overflow-scrolling:touch}
+.gallery figure{flex:0 0 86%;margin:0;scroll-snap-align:start;min-width:0}
+.gallery img,.media video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#dfe4ec}
+.media video{aspect-ratio:16/9}
+.media figcaption,.media-cap{margin-top:6px;font-size:13px;color:var(--mute)}
+.tenant ul{margin-top:16px;display:grid;gap:8px}
+.tenant li{position:relative;padding:12px 14px 12px 40px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.tenant li::before{content:"";position:absolute;left:15px;top:19px;width:12px;height:7px;border-left:2.5px solid var(--ok);border-bottom:2.5px solid var(--ok);transform:rotate(-45deg)}
+.tenant-note{margin-top:12px;font-weight:600}
+.check-grid{display:grid;gap:16px;margin-top:18px}
+.check-form{display:grid;gap:16px;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.field{display:grid;gap:6px;min-width:0}
+.field>span,fieldset legend{font-size:14px;font-weight:600}
+input:not([type=checkbox]):not([type=radio]):not([type=range]):not(.calc-num),select,textarea{width:100%;min-width:0;padding:11px 12px;background:#fff;color:var(--navy);border:1.5px solid var(--line);border-radius:8px;font:inherit;font-size:16px}
+input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--sign);outline-offset:2px}
+fieldset{min-width:0;margin:0;padding:0;border:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{position:relative;cursor:pointer}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip span{display:block;padding:8px 13px;background:#fff;border:1.5px solid var(--line);border-radius:999px;font-size:14px;transition:background .12s,border-color .12s,color .12s}
+.chip input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--sign);outline-offset:2px}
+.verdict{height:100%;padding:20px 18px;border-radius:12px;border:2px solid var(--line);background:var(--card)}
+.verdict h3{margin-top:10px;font-size:22px;font-weight:700;line-height:1.3}
+.verdict p{margin-top:8px}
+.verdict.empty{border-style:dashed;color:var(--mute)}
+.verdict.empty h3{margin-top:0;font-size:18px;color:var(--navy-2)}
+.badge{display:inline-block;padding:4px 12px;border-radius:4px;color:#fff;font-size:14px;font-weight:700}
+.verdict.ok{border-color:var(--ok);background:#f0f8f3}.verdict.ok .badge{background:var(--ok)}
+.verdict.review{border-color:var(--review);background:#fdf6e7}.verdict.review .badge{background:var(--review)}
+.verdict.no{border-color:var(--no);background:#fcefee}.verdict.no .badge{background:var(--no)}
+.reasons{font-size:14px;color:var(--navy-2)}
+.verdict-next{display:inline-flex;gap:8px;margin-top:16px;padding:10px 16px;background:var(--navy);color:#fff;font-weight:600;text-decoration:none;border-radius:6px}
+.form{display:grid;gap:22px;margin-top:18px;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.picked{display:grid;gap:4px;padding:12px 14px;background:var(--paper);border-radius:8px;font-size:14px}
+.picked b{display:inline-block;min-width:68px;color:var(--mute);font-weight:600}
+.picked a{margin-top:4px;font-weight:600;text-underline-offset:4px}
+.group{display:grid;gap:14px}
+.group legend{margin-bottom:12px;padding-bottom:6px;width:100%;border-bottom:2px solid var(--navy);font-size:16px;font-weight:700}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.consent{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-size:14px;color:var(--navy-2)}
+.consent input{width:20px;height:20px;margin-top:2px;accent-color:var(--navy)}
+.error{padding:10px 12px;background:#fcefee;border:1.5px solid var(--no);border-radius:8px;color:var(--no);font-weight:600;font-size:14px}
+.submit{width:100%;padding:16px;background:var(--navy);color:#fff;border:0;border-radius:8px;font:inherit;font-size:18px;font-weight:700;cursor:pointer;transition:background .15s}
+.submit:hover{background:#1b3560}
+.submit:disabled{background:#7b879a;cursor:wait}
+.done{margin-top:18px;padding:26px 20px;background:#f0f8f3;border:2px solid var(--ok);border-radius:12px}
+.done h3{font-size:22px;font-weight:700}
+.done p{margin-top:8px}
+.steps{counter-reset:step;display:grid;margin-top:18px}
+.steps li{counter-increment:step;position:relative;display:grid;gap:2px;padding:0 0 22px 52px}
+.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:34px;height:34px;display:grid;place-items:center;background:var(--navy);color:#fff;border-radius:50%;font-family:"IBM Plex Mono",monospace;font-weight:600}
+.steps li::after{content:"";position:absolute;left:16px;top:38px;bottom:4px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps b{font-size:17px}
+.steps span{color:var(--mute)}
+.faq{margin-top:18px;border-top:2px solid var(--navy)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{padding:16px 28px 16px 0;font-weight:600;font-size:17px;cursor:pointer;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:22px;font-weight:400}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding:0 0 18px;color:var(--navy-2)}
+.foot{margin-top:56px;padding-top:26px;padding-bottom:44px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.foot-brand{font-weight:700;color:var(--navy);font-size:16px}
+.foot ul{margin-top:10px;display:grid;gap:4px}
+.foot li b{color:var(--navy);font-weight:600;margin-right:6px}
+.foot-note{margin-top:14px;font-size:13px}
+[hidden]{display:none!important}
+section[id],#done{scroll-margin-top:72px}
+@media(min-width:720px){
+.top{padding:14px 32px}
+.hero,.section,.foot{padding-left:32px;padding-right:32px}
+.terms{grid-template-columns:1fr 1fr}
+.terms>div:nth-child(odd){border-right:1px solid var(--line)}
+.tenant ul{grid-template-columns:1fr 1fr}
+.group{grid-template-columns:1fr 1fr}
+.group legend,.wide{grid-column:1/-1}
+.form,.check-form{padding:26px}
+.factory.has-media{grid-template-columns:.8fr 1.2fr;align-items:start;padding:24px}
+.gallery figure{flex-basis:62%}
+}
+@media(min-width:960px){
+.hero{grid-template-columns:1.15fr .85fr;align-items:center;gap:48px;padding-top:64px;padding-bottom:56px}
+.calc{padding:28px 26px}
+.check-grid{grid-template-columns:1.2fr .8fr;align-items:stretch}
+.section{padding-top:64px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top">팩토리스타트 <span>FactoryStart</span></a>
+  <a class="top-cta" href="#check">입주 신청</a>
+</header>
+
+<main>
+<section id="top" class="hero">
+  <div>
+    <p class="kicker">상주 · 천안 · 보령 공장 분할 임대</p>
+    <h1>입찰용 공장,<br>평당 월 1만원</h1>
+    <p class="lead">건물 1평을 빌리면 야적장 1평이 함께 따라옵니다. 100평부터 나눠 임대하고, 설비를 들여 실제로 생산하는 업체에만 임대합니다.</p>
+    <div class="hero-actions">
+      <a class="cta-check" href="#check">내 업종 가능 여부 확인 <span aria-hidden="true">↓</span></a>
+      <a class="link-apply" href="#apply">바로 신청하기</a>
+    </div>
+  </div>
+  <aside class="calc" aria-labelledby="calc-title">
+    <h2 id="calc-title">월 비용 계산</h2>
+    <label class="calc-input">
+      <span>필요한 건물 면적</span>
+      <div><input class="calc-num" id="calc-num" type="number" inputmode="numeric" min="100" max="6000" step="10" value="300" aria-describedby="calc-hint"><em>평</em></div>
+    </label>
+    <input class="calc-range" id="calc-range" type="range" min="100" max="2000" step="50" value="300" aria-label="건물 면적 조절">
+    <p id="calc-hint" class="calc-hint"></p>
+    <dl class="calc-rows">
+      <div><dt>월 임대료</dt><dd id="c-rent"></dd></div>
+      <div><dt>전기료, 관리비</dt><dd id="c-mgmt"></dd></div>
+      <div><dt>부가세</dt><dd id="c-vat"></dd></div>
+      <div class="total"><dt>월 합계</dt><dd id="c-total"></dd></div>
+      <div class="deposit"><dt>보증금 (월세 12개월분)</dt><dd id="c-deposit"></dd></div>
+    </dl>
+  </aside>
+</section>
+
+<section class="section" aria-labelledby="terms-title">
+  <h2 id="terms-title">임대 조건</h2>
+  <dl class="terms">
+    <div><dt>임대료</dt><dd><b>월 1만원</b>에 건물 1평 + 야적장 1평. 부가세 별도</dd></div>
+    <div><dt>보증금</dt><dd><b>월세 12개월분</b>. 월 300만원이면 3,600만원</dd></div>
+    <div><dt>최소 면적</dt><dd>건물 <b>100평</b>부터</dd></div>
+    <div><dt>최소 기간</dt><dd><b>6개월</b></dd></div>
+    <div><dt>전기료, 관리비</dt><dd>건물 평당 <b>월 1,000원</b></dd></div>
+    <div><dt>임차권 등기</dt><dd>등기에 협조합니다</dd></div>
+    <div><dt>구획</dt><dd>벽, 출입구, 전기 계량 분리는 임차 평수에 맞춰 협의</dd></div>
+  </dl>
+</section>
+
+<section class="section" aria-labelledby="factories-title">
+  <h2 id="factories-title">세 곳의 공장</h2>
+  <p class="section-lead">공장마다 임대 주체가 다릅니다. 계약과 세금계산서는 해당 법인 명의로 진행합니다.</p>
+  <div class="factories">
+    <article class="factory">
+      <div>
+        <div class="factory-head"><h3>천안 공장</h3><span class="tag tag-open">임대 가능</span></div>
+        <p class="factory-area">약 <b>1,600</b>평 임대 <span>/ 전체 약 10,000평</span></p>
+        <div class="bar" aria-hidden="true"><i style="width:16%"></i></div>
+        <dl>
+          <div><dt>임대 주체</dt><dd>(주)함라하우징</dd></div>
+          <div><dt>소재지</dt><dd>충남 천안시 동남구 수신면 해정1길 212-67</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="factory has-media">
+      <div>
+        <div class="factory-head"><h3>보령 공장</h3><span class="tag tag-open">임대 가능</span></div>
+        <p class="factory-area">약 <b>2,000</b>평 임대 <span>/ 전체 약 12,000평</span></p>
+        <div class="bar" aria-hidden="true"><i style="width:17%"></i></div>
+        <dl>
+          <div><dt>임대 주체</dt><dd>(주)함라</dd></div>
+          <div><dt>소재지</dt><dd>충남 보령시 청소면 충서로 4232-10</dd></div>
+        </dl>
+      </div>
+      <div class="media">
+        <div class="gallery" tabindex="0" aria-label="보령 공장 사진 4장">
+          <figure><img src="photos/boryeong-4.jpg" alt="보령 공장 야적장과 진입로" loading="lazy"><figcaption>야적장과 진입로</figcaption></figure>
+          <figure><img src="photos/boryeong-1.jpg" alt="보령 공장 전경" loading="lazy"><figcaption>공장 전경</figcaption></figure>
+          <figure><img src="photos/boryeong-3.jpg" alt="보령 공장 생산동" loading="lazy"><figcaption>생산동</figcaption></figure>
+          <figure><img src="photos/boryeong-2.jpg" alt="보령 공장 사무동과 마당" loading="lazy"><figcaption>사무동과 마당</figcaption></figure>
+        </div>
+        <p class="media-cap">옆으로 넘겨 보세요. 실제 현장 사진입니다.</p>
+      </div>
+    </article>
+    <article class="factory has-media">
+      <div>
+        <div class="factory-head"><h3>상주 공장</h3><span class="tag tag-talks">협의 중</span></div>
+        <p class="factory-area">약 <b>2,000</b>평 임대 <span>/ 전체 약 10,000평</span></p>
+        <div class="bar" aria-hidden="true"><i style="width:20%"></i></div>
+        <dl>
+          <div><dt>임대 주체</dt><dd>(주)함라에이원</dd></div>
+          <div><dt>소재지</dt><dd>경북 상주시 모서면 중화로 991</dd></div>
+        </dl>
+        <p class="factory-note">현재 다른 임대 협의가 진행 중이라 임대 가능 면적이 달라질 수 있습니다.</p>
+      </div>
+      <div class="media">
+        <video controls muted playsinline preload="metadata" poster="photos/sangju-poster.jpg" aria-label="상주 공장 전경 영상">
+          <source src="photos/sangju.mp4" type="video/mp4">
+        </video>
+        <p class="media-cap">상주 공장 전경 (9초 영상)</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section tenant" aria-labelledby="tenant-title">
+  <h2 id="tenant-title">이런 업체에 임대합니다</h2>
+  <ul>
+    <li>설비를 들이고 인력을 두어 실제로 생산하는 업체</li>
+    <li>업종이 해당 공장의 용도지역과 건축물 용도에서 허용되는 업체</li>
+    <li>국세와 지방세 체납이 없고 사업자 상태가 정상인 업체</li>
+    <li>직접생산확인 취소나 입찰참가자격 제한이 진행 중이지 않은 업체</li>
+    <li>임차 공간을 다시 빌려주지 않는 업체</li>
+  </ul>
+  <p class="tenant-note">주소만 필요한 경우나 설비 반입 계획이 없는 신청은 받지 않습니다.</p>
+</section>
+
+<section id="check" class="section" aria-labelledby="check-title">
+  <p class="step">1단계</p>
+  <h2 id="check-title">내 업종, 입주할 수 있을까</h2>
+  <p class="section-lead">업종과 공정을 고르면 결과가 바로 나옵니다.</p>
+  <div class="check-grid">
+    <div class="check-form">
+      <label class="field"><span>업종</span>
+        <select id="industry"><option value="">업종을 선택하세요</option></select>
+      </label>
+      <label class="field" id="industry-etc-wrap" hidden><span>업종 직접 입력</span>
+        <input id="industry-etc" maxlength="80" placeholder="예: 유리 가공">
+      </label>
+      <fieldset><legend>주요 공정 (해당하는 것 모두)</legend><div class="chips" id="processes"></div></fieldset>
+      <fieldset><legend>희망 공장</legend><div class="chips" id="factory-choices"></div></fieldset>
+    </div>
+    <div aria-live="polite" id="verdict-wrap"></div>
+  </div>
+</section>
+
+<section id="apply" class="section" aria-labelledby="apply-title">
+  <p class="step">2단계</p>
+  <h2 id="apply-title">입주 신청서</h2>
+  <p class="section-lead">접수되면 공장별로 검토한 뒤 적어 주신 메일로 답해 드립니다.</p>
+  <div class="done" id="done" role="status" hidden>
+    <h3>신청이 접수되었습니다</h3>
+    <p>공장별로 검토한 뒤 적어 주신 메일로 답해 드립니다.</p>
+  </div>
+  <form class="form" id="apply-form">
+    <div class="picked">
+      <p><b>업종</b> <span id="p-industry">아직 선택하지 않았습니다</span></p>
+      <p><b>공정</b> <span id="p-processes">선택 없음</span></p>
+      <p><b>희망 공장</b> <span id="p-factory">상관없음</span></p>
+      <a href="#check">1단계에서 바꾸기</a>
+    </div>
+    <fieldset class="group"><legend>업체</legend>
+      <label class="field"><span>상호</span><input name="company" required maxlength="80" autocomplete="organization"></label>
+      <label class="field"><span>대표자</span><input name="ceo" required maxlength="40"></label>
+      <label class="field"><span>사업자등록번호</span><input name="bizNo" required inputmode="numeric" pattern="\d{3}-?\d{2}-?\d{5}" placeholder="000-00-00000"></label>
+      <label class="field"><span>담당자</span><input name="contactName" required maxlength="40" autocomplete="name"></label>
+      <label class="field"><span>연락처</span><input name="phone" required type="tel" autocomplete="tel" placeholder="010-0000-0000"></label>
+      <label class="field"><span>이메일</span><input name="email" required type="email" autocomplete="email" maxlength="120"></label>
+    </fieldset>
+    <fieldset class="group"><legend>생산과 공간</legend>
+      <label class="field wide"><span>생산 품목</span><input name="product" required maxlength="200" placeholder="예: 금속제 울타리, 배전반"></label>
+      <label class="field wide"><span>들여올 설비 (선택)</span><input name="equipment" maxlength="300" placeholder="예: 절곡기 1대, 용접기 3대"></label>
+      <label class="field"><span>필요한 건물 면적 (평)</span><input name="buildingPyeong" required type="number" inputmode="numeric" min="100" max="6000" value="300"></label>
+      <label class="field"><span>필요한 야적장 면적 (평, 선택)</span><input name="yardPyeong" type="number" inputmode="numeric" min="0" max="6000"></label>
+      <label class="field"><span>필요 전력 (선택)</span><input name="power" maxlength="60" placeholder="예: 100kW"></label>
+      <label class="field"><span>크레인, 층고 요구 (선택)</span><input name="crane" maxlength="120" placeholder="예: 5톤 호이스트, 층고 8m"></label>
+    </fieldset>
+    <fieldset class="group"><legend>일정과 입찰</legend>
+      <label class="field"><span>입주 희망 시기</span><input name="moveIn" required type="month"></label>
+      <label class="field"><span>임대 기간 (개월)</span><input name="termMonths" required type="number" inputmode="numeric" min="6" max="240" value="12"></label>
+      <label class="field wide"><span>목표로 하는 직접생산확인 품목 (선택)</span><input name="bidItem" maxlength="120"></label>
+      <div class="field wide"><span>현재 공장이 있나요</span>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="hasFactory" value="없음" checked><span>없음</span></label>
+          <label class="chip"><input type="radio" name="hasFactory" value="있음"><span>있음</span></label>
+        </div>
+      </div>
+      <label class="field wide"><span>남기실 말 (선택)</span><textarea name="memo" rows="3" maxlength="1000"></textarea></label>
+    </fieldset>
+    <label class="hp" aria-hidden="true">홈페이지<input name="website" tabindex="-1" autocomplete="off"></label>
+    <label class="consent"><input type="checkbox" name="consent" required>
+      <span>개인정보 수집과 이용에 동의합니다. 수집 항목: 상호, 대표자, 사업자등록번호, 담당자, 연락처, 이메일. 이용 목적: 입주 상담과 검토 결과 안내. 보유 기간: 상담 종료 후 1년. 신청 내용은 메일 전송 서비스(FormSubmit)를 거쳐 담당자 메일로 전달됩니다.</span>
+    </label>
+    <p class="error" id="form-error" role="alert" hidden></p>
+    <button class="submit" id="submit-btn" type="submit">입주 신청 보내기</button>
+  </form>
+</section>
+
+<section class="section" aria-labelledby="steps-title">
+  <h2 id="steps-title">신청부터 입주까지</h2>
+  <ol class="steps">
+    <li><b>업종 확인과 신청</b><span>이 페이지에서 업종을 확인하고 신청서를 보냅니다.</span></li>
+    <li><b>공장별 검토</b><span>업종과 공정을 공장별로 검토해 메일로 답합니다.</span></li>
+    <li><b>현장 방문</b><span>구획, 진입로, 야적장, 전기를 직접 확인합니다.</span></li>
+    <li><b>임대차 계약</b><span>해당 법인과 계약하고 보증금을 납부합니다.</span></li>
+    <li><b>설비 반입과 공장등록</b><span>설비를 들인 뒤 임차 구획을 기준으로 등록을 진행합니다.</span></li>
+  </ol>
+</section>
+
+<section class="section" aria-labelledby="faq-title">
+  <h2 id="faq-title">자주 묻는 질문</h2>
+  <div class="faq">
+    <details><summary>공장등록이나 직접생산확인을 보장하나요?</summary><p>보장하지 않습니다. 등록과 확인은 임차 업체가 업종, 설비, 인력 요건을 갖추어야 나옵니다. 팩토리스타트는 그 요건을 갖출 수 있는 실제 생산 공간과 정식 임대차계약서, 세금계산서를 제공합니다.</p></details>
+    <details><summary>주소만 빌릴 수 있나요?</summary><p>받지 않습니다. 설비를 들이고 실제로 생산하는 업체에만 임대합니다.</p></details>
+    <details><summary>보증금은 얼마인가요?</summary><p>월세 12개월분입니다. 건물 300평이면 월세 300만원, 보증금 3,600만원입니다. 임차권 등기에 협조합니다.</p></details>
+    <details><summary>전기료와 관리비는 어떻게 되나요?</summary><p>건물 평당 월 1,000원입니다. 임대료와 마찬가지로 부가세는 별도입니다.</p></details>
+    <details><summary>공간은 어떻게 나뉘나요?</summary><p>벽, 출입구, 전기 계량 분리는 임차 평수에 맞춰 협의해서 정합니다.</p></details>
+    <details><summary>상주 공장도 신청할 수 있나요?</summary><p>신청은 받습니다. 다만 현재 다른 임대 협의가 진행 중이라 임대 가능 면적이 달라질 수 있고, 협의 결과에 따라 안내해 드립니다.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p class="foot-brand">팩토리스타트</p>
+  <ul>
+    <li><b>(주)함라하우징</b> 충남 천안시 동남구 수신면 해정1길 212-67</li>
+    <li><b>(주)함라</b> 충남 보령시 청소면 충서로 4232-10</li>
+    <li><b>(주)함라에이원</b> 경북 상주시 모서면 중화로 991</li>
+  </ul>
+  <p class="foot-note">이 페이지의 업종 판정은 1차 안내이며, 최종 입주 여부는 공장별 검토 후 확정됩니다. 문의: 인스타그램 <a href="https://www.instagram.com/factorystart.kr/">@factorystart.kr</a></p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  // 신청서가 전달되는 주소. 활성화 후 FormSubmit이 주는 별칭으로 바꾸면 메일 주소가 페이지에 드러나지 않는다.
+  var FORM_ENDPOINT = "https://formsubmit.co/ajax/areumdo.0227@gmail.com";
+
+  var TERMS = { rent: 10000, mgmt: 1000, depositMonths: 12, minPyeong: 100, minMonths: 6, vat: 0.1 };
+
+  var INDUSTRIES = [
+    { id: "metal", label: "금속 가공, 금속구조물", base: "ok" },
+    { id: "machine", label: "기계, 장비 제작", base: "ok" },
+    { id: "building", label: "건자재, 판넬, 지붕재 가공", base: "ok" },
+    { id: "furniture", label: "가구, 목재 가공", base: "ok" },
+    { id: "electric", label: "전기, 전자 조립 (배전반, 조명 등)", base: "ok" },
+    { id: "facility", label: "조경, 교통, 안전 시설물 제작", base: "ok" },
+    { id: "plastic", label: "플라스틱, 고무 성형", base: "review" },
+    { id: "concrete", label: "콘크리트, 시멘트 제품", base: "review" },
+    { id: "food", label: "식품 제조", base: "review" },
+    { id: "print", label: "인쇄, 광고물 제작", base: "review" },
+    { id: "textile", label: "섬유, 봉제", base: "review" },
+    { id: "chemical", label: "화학제품, 도료, 접착제 제조", base: "no" },
+    { id: "waste", label: "폐기물 처리, 재활용", base: "no" },
+    { id: "readymix", label: "레미콘, 아스콘", base: "no" },
+    { id: "etc", label: "기타 (직접 입력)", base: "review" }
+  ];
+  var PROCESSES = [
+    { id: "cut", label: "절단, 절곡, 프레스", effect: "ok" },
+    { id: "weld", label: "용접", effect: "ok" },
+    { id: "assemble", label: "조립, 포장", effect: "ok" },
+    { id: "paint", label: "도장 (분체, 액체)", effect: "review" },
+    { id: "wastewater", label: "폐수가 나오는 세척, 가공", effect: "review" },
+    { id: "plating", label: "도금, 산·알칼리 표면처리", effect: "no" },
+    { id: "casting", label: "주물, 용해", effect: "no" },
+    { id: "dye", label: "염색, 피혁 가공", effect: "no" },
+    { id: "hazmat", label: "위험물, 유해화학물질 다량 보관", effect: "no" }
+  ];
+  var FACTORY_CHOICES = [
+    { id: "cheonan", label: "천안 공장" },
+    { id: "boryeong", label: "보령 공장" },
+    { id: "sangju", label: "상주 공장" },
+    { id: "any", label: "상관없음" }
+  ];
+  // 공장별 예외. 업종 id 또는 공정 id에 판정을 덮어쓴다. 예: { cheonan: { paint: "no" } }
+  var FACTORY_OVERRIDES = { cheonan: {}, boryeong: {}, sangju: {} };
+  var RANK = { ok: 0, review: 1, no: 2 };
+  var COPY = {
+    ok: { badge: "가능", title: "입주 가능 업종입니다", body: "1차 판정입니다. 신청하시면 공장별 세부 검토를 거쳐 확정해 드립니다." },
+    review: { badge: "검토 필요", title: "공장별 검토가 필요한 업종입니다", body: "신청하시면 검토 결과를 메일로 알려 드립니다." },
+    no: { badge: "불가", title: "입주가 어려운 공정입니다", body: "배출시설 부담이 큰 공정은 세 공장 모두 받지 않습니다." }
+  };
+
+  var state = { industry: "", industryEtc: "", processes: [], factory: "any" };
+  var $ = function (id) { return document.getElementById(id); };
+  var won = function (n) { return n.toLocaleString("ko-KR"); };
+  var find = function (list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; return null; };
+
+  function judge() {
+    var over = FACTORY_OVERRIDES[state.factory] || {};
+    var hits = [];
+    var ind = find(INDUSTRIES, state.industry);
+    if (ind) hits.push({ v: over[ind.id] || ind.base, label: ind.label });
+    state.processes.forEach(function (pid) {
+      var p = find(PROCESSES, pid);
+      if (p) hits.push({ v: over[p.id] || p.effect, label: p.label });
+    });
+    var verdict = "ok";
+    hits.forEach(function (h) { if (RANK[h.v] > RANK[verdict]) verdict = h.v; });
+    var reasons = verdict === "ok" ? [] : hits.filter(function (h) { return h.v === verdict; }).map(function (h) { return h.label; });
+    return { verdict: verdict, reasons: reasons };
+  }
+
+  // 계산기
+  function renderCalc(raw) {
+    var n = parseInt(raw, 10);
+    var valid = isFinite(n) && n >= TERMS.minPyeong;
+    var p = valid ? Math.min(n, 6000) : TERMS.minPyeong;
+    var rent = p * TERMS.rent, mgmt = p * TERMS.mgmt, vat = Math.round((rent + mgmt) * TERMS.vat);
+    $("c-rent").textContent = won(rent) + "원";
+    $("c-mgmt").textContent = won(mgmt) + "원";
+    $("c-vat").textContent = won(vat) + "원";
+    $("c-total").textContent = won(rent + mgmt + vat) + "원";
+    $("c-deposit").textContent = won(rent * TERMS.depositMonths) + "원";
+    $("calc-hint").textContent = valid
+      ? "건물 " + won(p) + "평 + 야적장 " + won(p) + "평 기준"
+      : "최소 면적은 " + TERMS.minPyeong + "평입니다. " + TERMS.minPyeong + "평 기준으로 보여 드립니다.";
+    return p;
+  }
+  $("calc-num").addEventListener("input", function (e) { var p = renderCalc(e.target.value); $("calc-range").value = Math.min(p, 2000); });
+  $("calc-range").addEventListener("input", function (e) { $("calc-num").value = e.target.value; renderCalc(e.target.value); });
+  renderCalc("300");
+
+  // 1단계 선택지
+  INDUSTRIES.forEach(function (i) { var o = document.createElement("option"); o.value = i.id; o.textContent = i.label; $("industry").appendChild(o); });
+  function chip(type, name, item, checked) {
+    var l = document.createElement("label"); l.className = "chip";
+    var inp = document.createElement("input"); inp.type = type; inp.name = name; inp.value = item.id; inp.checked = !!checked;
+    var s = document.createElement("span"); s.textContent = item.label;
+    l.appendChild(inp); l.appendChild(s); return l;
+  }
+  PROCESSES.forEach(function (p) { $("processes").appendChild(chip("checkbox", "proc", p, false)); });
+  FACTORY_CHOICES.forEach(function (f) { $("factory-choices").appendChild(chip("radio", "factory-choice", f, f.id === "any")); });
+
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  function renderVerdict() {
+    var wrap = $("verdict-wrap"); wrap.innerHTML = "";
+    var box;
+    if (!state.industry) {
+      box = el("div", "verdict empty");
+      box.appendChild(el("h3", "", "업종을 고르면 여기에 결과가 나옵니다"));
+      box.appendChild(el("p", "", "가능, 검토 필요, 불가 세 가지로 알려 드립니다."));
+    } else {
+      var r = judge(), c = COPY[r.verdict];
+      box = el("div", "verdict " + r.verdict);
+      box.appendChild(el("span", "badge", c.badge));
+      box.appendChild(el("h3", "", c.title));
+      box.appendChild(el("p", "", c.body));
+      if (r.reasons.length) box.appendChild(el("p", "reasons", "해당 항목: " + r.reasons.join(" / ")));
+      if (state.factory === "sangju") box.appendChild(el("p", "reasons", "상주 공장은 현재 다른 임대 협의가 진행 중입니다."));
+      if (r.verdict !== "no") { var a = el("a", "verdict-next", "이 내용으로 신청서 쓰기 →"); a.href = "#apply"; box.appendChild(a); }
+    }
+    wrap.appendChild(box);
+    var ind = find(INDUSTRIES, state.industry);
+    $("p-industry").textContent = ind ? ind.label + (state.industry === "etc" && state.industryEtc ? " (" + state.industryEtc + ")" : "") : "아직 선택하지 않았습니다";
+    var pl = PROCESSES.filter(function (p) { return state.processes.indexOf(p.id) >= 0; }).map(function (p) { return p.label; });
+    $("p-processes").textContent = pl.length ? pl.join(", ") : "선택 없음";
+    $("p-factory").textContent = find(FACTORY_CHOICES, state.factory).label;
+  }
+  $("industry").addEventListener("change", function (e) { state.industry = e.target.value; $("industry-etc-wrap").hidden = state.industry !== "etc"; renderVerdict(); });
+  $("industry-etc").addEventListener("input", function (e) { state.industryEtc = e.target.value.trim(); renderVerdict(); });
+  $("processes").addEventListener("change", function () {
+    state.processes = Array.prototype.slice.call(document.querySelectorAll("#processes input:checked")).map(function (i) { return i.value; });
+    renderVerdict();
+  });
+  $("factory-choices").addEventListener("change", function (e) { state.factory = e.target.value; renderVerdict(); });
+  renderVerdict();
+
+  // 2단계 제출
+  var form = $("apply-form"), errBox = $("form-error"), btn = $("submit-btn");
+  function fail(msg) { errBox.textContent = msg; errBox.hidden = false; btn.disabled = false; btn.textContent = "입주 신청 보내기"; }
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    errBox.hidden = true;
+    if (!state.industry) return fail("위 1단계에서 업종을 먼저 선택해 주세요.");
+    var r = judge();
+    if (r.verdict === "no") return fail("선택하신 공정은 입주가 어렵습니다. 1단계 선택을 확인해 주세요.");
+    var fd = new FormData(form), g = function (k) { return String(fd.get(k) || "").trim(); };
+    if (g("website")) { form.hidden = true; $("done").hidden = false; return; }
+    var ind = find(INDUSTRIES, state.industry);
+    var industryText = ind.label + (state.industry === "etc" && state.industryEtc ? " (" + state.industryEtc + ")" : "");
+    var payload = {
+      _subject: "[팩토리스타트 입주신청] " + g("company") + " / " + industryText + " / " + g("buildingPyeong") + "평",
+      _replyto: g("email"),
+      _template: "table",
+      _captcha: "false",
+      "1차 판정": COPY[r.verdict].badge + (r.reasons.length ? " (" + r.reasons.join(" / ") + ")" : ""),
+      "희망 공장": find(FACTORY_CHOICES, state.factory).label,
+      "업종": industryText,
+      "주요 공정": $("p-processes").textContent,
+      "상호": g("company"),
+      "대표자": g("ceo"),
+      "사업자등록번호": g("bizNo"),
+      "담당자": g("contactName"),
+      "연락처": g("phone"),
+      "이메일": g("email"),
+      "생산 품목": g("product"),
+      "들여올 설비": g("equipment") || "-",
+      "건물 면적(평)": g("buildingPyeong"),
+      "야적장 면적(평)": g("yardPyeong") || "-",
+      "필요 전력": g("power") || "-",
+      "크레인·층고": g("crane") || "-",
+      "입주 희망 시기": g("moveIn"),
+      "임대 기간(개월)": g("termMonths"),
+      "목표 직접생산확인 품목": g("bidItem") || "-",
+      "현재 공장": g("hasFactory"),
+      "남긴 말": g("memo") || "-"
+    };
+    btn.disabled = true; btn.textContent = "보내는 중";
+    fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) })
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        if (String(data.success) !== "true") throw new Error("not accepted");
+        form.hidden = true; $("done").hidden = false;
+        $("done").scrollIntoView({ block: "center" });
+      })
+      .catch(function () {
+        fail("지금은 접수가 되지 않습니다. 잠시 뒤 다시 보내시거나 인스타그램 @factorystart.kr 로 메시지를 남겨 주세요.");
+      });
+  });
+})();
+</script>
+</body>
+</html>
